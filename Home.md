@@ -1,6 +1,8 @@
 ##  Welcome to the OBASEB  !
 
-[](https://drive.google.com/open?id=1DBBLmdvZ9a4-k9T0A30hpATcL3etOWIq)
+For Downland : https://github.com/AtahanEkici/OBASEB/releases
+
+Go this Url and click OBASEB.msi.
 
 ###  What is the OBASEB ?
 
